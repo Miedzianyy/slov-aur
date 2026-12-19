@@ -15,4 +15,4 @@ sudo make install
 ```
 ### ToaruOS
 (You know that this is repo for arch?) 
-Work in progress/not avaiable
+Work in progress/not available
